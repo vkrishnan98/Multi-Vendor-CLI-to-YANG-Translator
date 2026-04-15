@@ -1,0 +1,11 @@
+Enter CLI command: {
+  "interfaces": {
+    "interface": [
+      {
+        "name": "eth1",
+        "ip": "192.168.10.10",
+        "admin-status": "down"
+      }
+    ]
+  }
+}
